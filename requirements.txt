@@ -10,4 +10,11 @@ numpy
 pillow
 scipy
 lapx
+pydantic
+pydantic-settings
+python-dotenv
+fastapi
+uvicorn
+sqlalchemy
 fpdf2
+reportlab
