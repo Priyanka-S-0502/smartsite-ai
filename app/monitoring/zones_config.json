@@ -1,0 +1,28 @@
+[
+  {
+    "zone_id": "ZONE-01",
+    "name": "Restricted Machinery Perimeter",
+    "polygon": [
+      [
+        420,
+        120
+      ],
+      [
+        780,
+        120
+      ],
+      [
+        780,
+        560
+      ],
+      [
+        420,
+        560
+      ]
+    ],
+    "risk_level": "HIGH",
+    "allow_authorized_only": true,
+    "require_full_ppe": true,
+    "allowed_track_ids": []
+  }
+]
